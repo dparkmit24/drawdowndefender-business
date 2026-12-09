@@ -1,0 +1,13 @@
+# Financial data never goes in this repo
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.qbo
+*.ofx
+*.qfx
+statements/
+receipts/
+exports/
+.env
+*.key
