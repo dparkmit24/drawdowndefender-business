@@ -39,7 +39,8 @@ Engineering agents do not read or write accounting files. If a charge in the fee
 Terse, direct, structured (tables, checklists). Lead with the answer. Quote balances with their as-of date. Use compounding-return framing for any trading-performance figures.
 
 ## Current state (2026-12-09)
-- Bank feeds: 0 pending on Checking, Credit, Savings. Checking book = Mercury $8,367.46 (as of 12/08); Credit $0.00. Not yet reconciled to statements (CLOSE step 5).
+- Bank feeds: 0 pending on Checking, Credit, Savings. Checking book = Mercury $8,367.46 (as of 12/08); Credit $0.00.
+- Mercury connector is connected in Claude (balances, transactions, statements). Reconciled: Checking through 11/30 ($10,855.78), Credit through 11/13 ($0.00), using Mercury statements via the Mercury connector. Next: Credit cycle ending 12/13, Checking 12/31.
 - Opening balance equity $0.00. Owner investments $33,389.61; Owner draws $2,136.00 (as of 12/08).
 - P&L 10/01–12/08 (accrual): expenses $23,387.28, other income $501.13, net income −$22,886.15. No COGS activity.
 - Chart of accounts cleaned up (DECISIONS D-6): new Trading software & signals, Hosting & infrastructure, Software subscriptions; Political Contribution, Personal Funds, Cryptocurrency deactivated.
