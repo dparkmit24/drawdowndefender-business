@@ -38,8 +38,10 @@ Engineering agents do not read or write accounting files. If a charge in the fee
 ## Style
 Terse, direct, structured (tables, checklists). Lead with the answer. Quote balances with their as-of date. Use compounding-return framing for any trading-performance figures.
 
-## Current state (2026-12-08)
-- 107 pending rows on Checking, 2 on Credit (Oct 28 – Dec 7). Nothing categorized yet beyond a few Oct opening entries.
-- $10,799.99 M1 deposit (10/26) sits in Opening balance equity → needs reclass to Owner investments.
-- Chart of accounts is a SaaS template plus stray custom accounts (Cryptocurrency, Political Contribution, Personal Funds, AI, Prop Trading Firm). Cleanup pending OPEN-3.
-- Blocking questions: OPEN-1 (Coinbase), OPEN-4 (Lark Dashboards), OPEN-5 (mixed-use), Payme Ltd identity.
+## Current state (2026-12-09)
+- Bank feeds: 0 pending on Checking, Credit, Savings. Checking book = Mercury $8,367.46 (as of 12/08); Credit $0.00. Not yet reconciled to statements (CLOSE step 5).
+- Opening balance equity $0.00. Owner investments $33,389.61; Owner draws $2,136.00 (as of 12/08).
+- P&L 10/01–12/08 (accrual): expenses $23,387.28, other income $501.13, net income −$22,886.15. No COGS activity.
+- Chart of accounts cleaned up (DECISIONS D-6): new Trading software & signals, Hosting & infrastructure, Software subscriptions; Political Contribution, Personal Funds, Cryptocurrency deactivated.
+- Resolved 12/09: OPEN-1 (Coinbase = personal), OPEN-4 (Lark = Lark Funding), OPEN-5 (100% business), Payme = SignalStart.
+- Still open: OPEN-2 (prop-firm tax treatment), OPEN-3 (COGS), OPEN-6 (S corp), OPEN-7 (1-800A role). Receipts > $75 not yet attached (Payme/SignalStart receipts are in Gmail as SignalStart emails).
